@@ -2,5 +2,3 @@
 An e-learning framework for building SCORM courses
 
 ## Background
-
-## Prerequisites
