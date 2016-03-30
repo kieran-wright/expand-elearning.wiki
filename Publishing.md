@@ -13,7 +13,7 @@ Within gulpfile.js enter the information about your course such as the name of t
 ### 3 
 Now simply run the following code within Command Line once you are within the node_modules/expand-elearning directory.
 
-`$ npm run expand-scorn`
+`$ npm run expand-scorm`
 
 ***
 
