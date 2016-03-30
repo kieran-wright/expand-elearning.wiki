@@ -16,4 +16,5 @@ h1{
 
 ###2
 Add a custom css file which holds all style for your pages of content. Simply add a new stylesheet link within index.html. For example add the following to the head of index.html:
+
 `<link href="css/custom.css" rel="stylesheet">`
