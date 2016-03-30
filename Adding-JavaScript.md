@@ -19,5 +19,5 @@ Add a custom JavaScript file which holds all JavaScript for your pages of conten
 `<script src="js/custom.js"></script>`
 
 ***
-[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Adding-JavaScript)
+[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Adding-CSS)
  | [Next >](https://github.com/kieran-wright/expand-elearning/wiki/Changing-Header,-Footer-and-Loader)
