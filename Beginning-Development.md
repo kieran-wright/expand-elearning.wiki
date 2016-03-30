@@ -5,7 +5,7 @@ During development Expand has an easy way to test your course content without ha
 
 `$ npm run expand-server`
 
-Now just visit **http://localhost:8000/course/index.html** in a web browser to test your course content as you develop.
+Now just visit <a href="http://localhost:8000/course/index.html" target="_blank">http://localhost:8000/course/index.html</a> in a web browser to test your course content as you develop.
 <a href="https://www.npmjs.com/package/local-web-server" target="_blank">Click here</a> to see config options for the web server.
 
 Once you have started the web server you will need to open a new Command Line window and cd to the location of your course and then into node_modules/expand-elearning. E.g. if Expand was installed on the Desktop you would run:
