@@ -1,8 +1,8 @@
-###*Introduction
+###Introduction
 * Background
 * Benefits
-###*Installation
+###Installation
 *Prerequisites
-###*Beginning Development
-###*Customisation
-###*Publishing
+###Beginning Development
+###Customisation
+###Publishing
