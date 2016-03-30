@@ -1,9 +1,15 @@
 ###Introduction
-* Background
-* Benefits
+* [Background](https://github.com/kieran-wright/expand-elearning/wiki)
+* [Benefits](https://github.com/kieran-wright/expand-elearning/wiki)
 
 ###Installation
-*Prerequisites
+* Prerequisites
+* Installing
+
 ###Beginning Development
+* Local Web Server
+* Structure
+* 
 ###Customisation
+
 ###Publishing
