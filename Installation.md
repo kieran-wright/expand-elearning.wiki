@@ -11,10 +11,15 @@ Installation is done through [npmjs.com](https://www.npmjs.com/package/expand-el
 
 1. Open your preferred command line interface. This could be Command Prompt on Windows or Terminal on Mac.
 2. Change directory to your where you want to download the Expand framework, to begin development. This could be on your Desktop or within a folder in your Documents. For example:
-    $ cd Desktop
+```
+$ cd Desktop
+```
 3. Install Expand using the following prompt:
-    $ npm install expand-learning
+```
+$ npm install expand-learning
+```
 4. Expand is now installed in your location within a folder named node_modules. In Command Line cd to Expand using:
-    $ cd node_modules/expand-elearning
-
+```
+$ cd node_modules/expand-elearning
+```
 You are now set to begin developing your e-learning course using Expand.
