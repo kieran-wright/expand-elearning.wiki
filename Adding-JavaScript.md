@@ -5,7 +5,6 @@ There are a couple of ways which you can add JavaScript to your e-learning cours
 Just like the Expand example e-learning course on page2.html you can add script tags to each page of content. The benefit of this is that when another developer amends the course, all JavaScript relating to that page will be within the relevant html page of content. The disadvantage is that you cannot reuse JavaScript functions across your different pages of content. For example:
 
 ```
-
 <script type="text/javascript">
 function hello() {
   console.log("hello world");
