@@ -21,4 +21,4 @@
 
 
 ***
-<a href="https://kieranwright.typeform.com/to/k4xVld">Send feedback</a>
+<a href="https://kieranwright.typeform.com/to/k4xVld" target="_blank">Send feedback</a>
