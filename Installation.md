@@ -27,3 +27,6 @@ Expand is now installed in your location within a folder named node_modules. In 
 $ cd node_modules/expand-elearning
 ```
 You are now set to begin developing your e-learning course using Expand.
+
+***
+[Next >](https://github.com/kieran-wright/expand-elearning/wiki/Beginning-Development)
