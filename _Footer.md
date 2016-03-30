@@ -1,1 +1,1 @@
-Expand is released under the [MIT license](https://tldrlegal.com/license/mit-license).
+Expand is released under the <a href="https://tldrlegal.com/license/mit-license" target="_blank">MIT license</a>.
