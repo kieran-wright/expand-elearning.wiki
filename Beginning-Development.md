@@ -21,4 +21,4 @@ Within the example course when you first downloaded Expand you will see that the
 
 ***
 [< Back](https://github.com/kieran-wright/expand-elearning/wiki/Beginning-Development)
- |[Next >](https://github.com/kieran-wright/expand-elearning/wiki/Expand-Functions)
+ | [Next >](https://github.com/kieran-wright/expand-elearning/wiki/Expand-Functions)
