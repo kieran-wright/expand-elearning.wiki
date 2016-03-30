@@ -20,4 +20,4 @@ Now simply run the following code within Command Line once you are within the no
 You will now have a new folder named **scorm** within expand-elearning directory with a SCORM zip file. Simply upload this to your LMS and you have a fully SCORM conformant e-learning course built using Expand.
 
 ***
-[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Publishing)
+[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Changing-Header,-Footer-and-Loader)
