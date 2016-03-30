@@ -12,5 +12,5 @@ To delete either the header or footer, delete the header.html or footer.html fil
 To remove the loader, delete the loader.html file. Within index.html remove the loader div. Delete the CSS from the style.css file within the Loader section. Finally, within the expand.js file there is a function named `loadContent()`, delete the corresponding line of code to stop Expand from loading the loader.
 
 ***
-[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Changing-Header,-Footer-and-Loader)
+[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Adding-JavaScript)
  | [Next >](https://github.com/kieran-wright/expand-elearning/wiki/Publishing)
