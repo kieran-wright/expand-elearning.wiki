@@ -1,0 +1,19 @@
+# Expand E-learning Framework
+
+## Web Server
+During development Expand includes an easy way to test your course content without having to upload it to a server or a LMS after every content change. Simply run:
+
+`$ npm run expand-server`
+
+Now just visit http://localhost:8000 in a web browser to test your course content as you develop. [Click here](https://www.npmjs.com/package/local-web-server) to see config options for the web server.
+
+## Expand Structure
+Once you've installed Expand you'll see an example e-learning course within the 'course' folder. This is made up from a combination of HTML, CSS and JS files. Below are some details about how Expand works:
+
+* Within index.html, Expand loads the following; header.html, footer.html, loader.html, return.html and page1.html.
+* Each time the user goes to another page page1.html is replaced with the next page, page2.html. This means that the browser doesn't reload upon every page load.
+* The only files which you will need to edit and create are the content of page1.html, page2.html etc. If you wish to customise the other files such as header.html, you can but it isn't necessary.
+
+### Important
+In order for Expand to handle bookmarking and page navigation it is important that you follow the file naming convention when creating your course content. The naming convention for the content pages simply follows page1.html, page2.html, page3.html etc.
+Within the example course when you first downloaded Expand you will see that there are four content pages from page1.html to page4.html. To add more pages of content simply duplicate one of these content pages and rename it page5.html. Expand will handle navigation from page4.html to page5.html without you needed to do anything else.
