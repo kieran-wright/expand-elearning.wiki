@@ -1,3 +1,4 @@
+# Expand E-learning Framework
 ## Adding JavaScript
 There are a couple of ways which you can add JavaScript to your e-learning course. The way you do it is up to you as a developer.
 
