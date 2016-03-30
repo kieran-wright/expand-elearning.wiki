@@ -20,5 +20,5 @@ In order for Expand to handle bookmarking and page navigation it is important th
 Within the example course when you first downloaded Expand you will see that there are four content pages from page1.html to page4.html. To add more pages of content simply duplicate one of these content pages and rename it page5.html. Expand will handle navigation from page4.html to page5.html without you needing to do anything else.
 
 ***
-[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Beginning-Development)
+[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Installation)
  | [Next >](https://github.com/kieran-wright/expand-elearning/wiki/Expand-Functions)
