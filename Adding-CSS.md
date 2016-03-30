@@ -20,5 +20,5 @@ Add a custom CSS file which holds all style for your pages of content. Simply ad
 `<link href="css/custom.css" rel="stylesheet">`
 
 ***
-[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Adding-CSS)
+[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Expand-Functions)
  | [Next >](https://github.com/kieran-wright/expand-elearning/wiki/Adding-JavaScript)
