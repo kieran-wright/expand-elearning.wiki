@@ -1,7 +1,7 @@
 # Expand E-learning Framework
 
 ## Web Server
-During development Expand includes an easy way to test your course content without having to upload it to a server or a LMS after every content change. Simply run:
+During development Expand has an easy way to test your course content without having to upload it to a server or a LMS after every content change. Simply run:
 
 `$ npm run expand-server`
 
