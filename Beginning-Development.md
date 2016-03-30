@@ -8,6 +8,12 @@ During development Expand has an easy way to test your course content without ha
 Now just visit **http://localhost:8000/course/index.html** in a web browser to test your course content as you develop.
 <a href="https://www.npmjs.com/package/local-web-server" target="_blank">Click here</a> to see config options for the web server.
 
+Once you have started the web server you will need to open a new Command Line window and cd to the location of your course and then into node_modules/expand-elearning. E.g. if Expand was installed on the Desktop you would run:
+
+`$ cd Desktop/node_modules/expand-elearning`
+
+Now you have two Command Line windows open. One running your local web server and the other ready for you to publish your SCORM e-learning course, which we will cover shortly.
+
 ## Expand Structure
 Once you've installed Expand you'll see an example e-learning course within the **course** folder. This is made up from a combination of HTML, CSS and JS files. Below are some details about how Expand works:
 
