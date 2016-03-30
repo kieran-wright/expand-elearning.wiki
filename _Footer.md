@@ -1,1 +1,1 @@
-Expand
+Expand is released under the MIT license.
