@@ -17,3 +17,7 @@ function hello() {
 Add a custom JavaScript file which holds all JavaScript for your pages of content. Simply add a new script link at the bottom of index.html. For example add the following to the bottom of index.html:
 
 `<script src="js/custom.js"></script>`
+
+***
+[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Adding-JavaScript)
+ | [Next >](https://github.com/kieran-wright/expand-elearning/wiki/Changing-Header,-Footer-and-Loader)
