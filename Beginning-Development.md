@@ -9,7 +9,7 @@ Now just visit http://localhost:8000 in a web browser to test your course conten
 <a href="https://www.npmjs.com/package/local-web-server" target="_blank">Click here</a> to see config options for the web server.
 
 ## Expand Structure
-Once you've installed Expand you'll see an example e-learning course within the 'course' folder. This is made up from a combination of HTML, CSS and JS files. Below are some details about how Expand works:
+Once you've installed Expand you'll see an example e-learning course within the **course** folder. This is made up from a combination of HTML, CSS and JS files. Below are some details about how Expand works:
 
 * Within index.html, Expand loads the following; header.html, footer.html, loader.html, return.html and page1.html.
 * Each time the user goes to another page page1.html is replaced with the next page, page2.html. This means that the browser doesn't reload upon every page load.
