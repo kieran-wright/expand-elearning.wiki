@@ -14,3 +14,7 @@ Benefits of Expand include:
 * Bookmarking automatically handled
 * Easily publish a SCORM zip with a single command line
 * Endless possibilities for development
+
+
+***
+[Next >](https://github.com/kieran-wright/expand-elearning/wiki/Installation)
