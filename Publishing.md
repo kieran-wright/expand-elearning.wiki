@@ -14,4 +14,6 @@ Within gulpfile.js enter the information about your course such as the name of t
 Now simply run the following code within Command Line once you are within the node_modules/expand-elearning/ directory.
 `$ npm run expand-scorn`
 
-> You will now have a new folder named **scorm** within expand-elearning directory with a SCORM zip file. Simply upload this to your LMS and you have a fully SCORM conformant e-learning course built using Expand.
+***
+
+You will now have a new folder named **scorm** within expand-elearning directory with a SCORM zip file. Simply upload this to your LMS and you have a fully SCORM conformant e-learning course built using Expand.
