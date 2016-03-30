@@ -12,3 +12,8 @@ As you will see within the Expand example e-learning course, Expand includes a v
 * `expand_complete();` - Sets the completion status of the course. Pass in either 'completed', 'incomplete', 'passed' or 'failed'. E.g. to set the completion status as completed use `expand_complete('completed');`.
 * `$ npm run expand-server` - Run within Command Line, this creates a local web server located at http://localhost:8000.
 * `$ npm run expand-scorm` - Run within Command Line, this publishes a SCORM conformant zip.
+
+
+***
+[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Expand-Functions)
+ | [Next >](https://github.com/kieran-wright/expand-elearning/wiki/Adding-CSS)
