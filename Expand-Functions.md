@@ -15,5 +15,5 @@ As you will see within the Expand example e-learning course, Expand includes a v
 
 
 ***
-[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Expand-Functions)
+[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Beginning-Development)
  | [Next >](https://github.com/kieran-wright/expand-elearning/wiki/Adding-CSS)
