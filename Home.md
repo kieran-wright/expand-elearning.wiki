@@ -1,6 +1,6 @@
 # Expand E-learning Framework
 ## Background
-Expand is an e-learning framework which allows you to build SCORM conformant e-learning courses using web technologies. Lifting the limitations posed by authoring tools meaning that you can develop an e-learning course using any web technology you wish.
+Expand is an e-learning framework which allows you to build SCORM conformant e-learning courses using web technologies. Lifting the limitations posed by authoring tools meaning that you can develop an e-learning course using any web technology that you wish.
 
 If you're familiar with HTML and CSS you'll have no problems building a SCORM conformant e-learning course using Expand. This documentation should give you everything you need to install and begin using Expand for building e-learning courses.
 
