@@ -16,7 +16,7 @@ $ cd Desktop
 ```
 3. Install Expand using the following prompt:
 ```
-$ npm install expand-learning
+$ npm install expand-elearning
 ```
 4. Expand is now installed in your location within a folder named node_modules. In Command Line cd to Expand using:
 ```
