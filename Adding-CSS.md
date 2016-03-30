@@ -18,3 +18,7 @@ h1{
 Add a custom CSS file which holds all style for your pages of content. Simply add a new stylesheet link within index.html. For example add the following to the head of index.html:
 
 `<link href="css/custom.css" rel="stylesheet">`
+
+***
+[< Back](https://github.com/kieran-wright/expand-elearning/wiki/Adding-CSS)
+ | [Next >](https://github.com/kieran-wright/expand-elearning/wiki/Adding-JavaScript)
