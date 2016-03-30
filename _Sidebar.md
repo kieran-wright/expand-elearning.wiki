@@ -1,10 +1,8 @@
-1. Introduction
+###*Introduction
 * Background
 * Benefits
-2. Installation
+###*Installation
 *Prerequisites
-3. Beginning Development
-
-4. Customisation
-
-5. Publishing
+###*Beginning Development
+###*Customisation
+###*Publishing
