@@ -10,9 +10,6 @@ In order to install Expand there are just a couple of things we need before we b
 Installation is done through [npmjs.com](https://www.npmjs.com/package/expand-elearning). Once you've installed Node.js, installation is incredibly simple and fast.
 
 ###1 
-
-***
-
 Open your preferred command line interface. This could be Command Prompt on Windows or Terminal on Mac.
 ###2
 Change directory to your where you want to download the Expand framework, to begin development. This could be on your Desktop or within a folder in your Documents. For example:
