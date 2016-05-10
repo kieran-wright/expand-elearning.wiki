@@ -30,4 +30,5 @@ $ cd node_modules/expand-elearning
 You are now set to begin developing your e-learning course using Expand. Why not skip to [Publishing](https://github.com/kieran-wright/expand-elearning/wiki/Publishing) and publish a SCORM conformant zip to see what an Expand course looks like in your LMS.
 
 ***
-[Next >](https://github.com/kieran-wright/expand-elearning/wiki/Beginning-Development)
+[< Back](https://github.com/kieran-wright/expand-elearning/wiki)
+ | [Next >](https://github.com/kieran-wright/expand-elearning/wiki/Beginning-Development)
